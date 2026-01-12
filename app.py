@@ -42,7 +42,7 @@ with driver.session() as session:
     CREATE CONSTRAINT section_id IF NOT EXISTS
     FOR (s:Section) REQUIRE s.sectionId IS UNIQUE
     """)
-  
+  #
 with driver.session() as session:
     session.run(  """
     CREATE CONSTRAINT chunk_id IF NOT EXISTS
